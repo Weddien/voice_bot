@@ -36,7 +36,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         
         if os.path.exists(audio_path):
             try:
-                
+            
                 with open(audio_path, 'rb') as audio_file:
                     message = await context.bot.send_audio(
                         chat_id=update.effective_chat.id,
