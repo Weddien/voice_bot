@@ -7,7 +7,7 @@ from telegram.constants import ParseMode
 file = open('token_1.env','r')
 TOKEN = file.read()
 file.close()
-print(TOKEN)
+
 logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     level=logging.INFO
