@@ -3,7 +3,11 @@ import logging
 from telegram import Update, InlineQueryResultCachedAudio, InlineQueryResultArticle, InputTextMessageContent
 from telegram.ext import Application, CommandHandler, InlineQueryHandler, ContextTypes, CallbackQueryHandler
 from telegram.constants import ParseMode
-from token_1 import TOKEN
+
+file = open('token_1.env','r')
+TOKEN = file.read()
+file.close()
+print(TOKEN)
 logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     level=logging.INFO
@@ -25,8 +29,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "Привет! Я бот для прослушивания аудио.\n\n"
         "Вот что я умею:\n"
         "- Используйте /list чтобы увидеть все доступные аудиофайлы\n"
-        "- В группах упомяните меня @botbotbotgfdfbot и выберите аудио из списка\n"
-        "- Используйте /upload_all для загрузки всех аудиофайлов (только для администратора)"
+        "- В группах упомяните меня @botbotbotgfdfbot и выберите аудио из списка\n"     
     )
 
     await update.message.reply_text("Начинаю загрузку аудиофайлов...")
