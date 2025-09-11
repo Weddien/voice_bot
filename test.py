@@ -3,14 +3,14 @@ import logging
 from telegram import Update, InlineQueryResultCachedAudio, InlineQueryResultArticle, InputTextMessageContent
 from telegram.ext import Application, CommandHandler, InlineQueryHandler, ContextTypes, CallbackQueryHandler
 from telegram.constants import ParseMode
-
+from token_1 import TOKEN
 logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     level=logging.INFO
 )
 logger = logging.getLogger(__name__)
 
-TOKEN = "8017137460:AAEJ65eB8kX2kPI2KRsn3m8J-V4M21OkiQs"
+
 AUDIO_DIR = "audio_files"
 
 AUDIO_FILES = {
